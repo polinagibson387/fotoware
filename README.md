@@ -119,3 +119,4 @@ Uploading a file with the same asset ID creates a new version. Previous versions
 Fotoware is a trademark of Fotoware AS. This page describes the Windows desktop client and browser access for the Fotoware digital asset management platform. Feature availability and interface labels may differ between releases, so consult the official Fotoware documentation for your deployed version.
 
 <!-- m:138aad302b -->
+
